@@ -2,6 +2,9 @@
 
 Proyek latihan penerapan standar pengelolaan dependensi, *reproducible build*, *containerization* multi-stage, dan otomasi CI/CD pada aplikasi Node.js (Pertemuan 13).
 
+NAMA: SULTAN SHALAHUDDIN AL AYUBI
+NIM: E41252399
+
 ## Prasyarat
 
 - Node.js `>=20.0.0` (versi ter-pin di `.nvmrc`: `20.11.1`, gunakan `nvm use` jika tersedia)
