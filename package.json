@@ -10,7 +10,7 @@
     "lint": "echo 'Lint placeholder' && exit 0"
   },
   "dependencies": {
-    "express": "4.22.3"
+    "express": "5.3.0"
   },
   "engines": {
     "node": ">=20.0.0"
